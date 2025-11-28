@@ -1,0 +1,4 @@
+ÑëÒ•,#genre#
+CCTV1,http://example.com/cctv1.m3u8
+ĞlÒ•,#genre#
+ºşÄÏĞlÒ•,http://example.com/hnws.m3u8
